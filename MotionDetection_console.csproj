@@ -53,6 +53,7 @@
   <ItemGroup>
     <None Include="App.config" />
     <EmbeddedResource Include="motion_detection.zip" />
+    <None Include="LICENSE" />
     <None Include="packages.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
